@@ -4,7 +4,7 @@ Loop a visual and an audio playlist to YouTube Live over RTMP — made for
 ambience / sleep-music channels that run a fixed-length live session
 (for example 30 minutes) from a small cloud box instead of a desktop PC.
 
-This project is sponsored by Sandcovery.
+Sponsored by [Sandcovery](https://www.sandcovery.com).
 
 ## Requirements
 
